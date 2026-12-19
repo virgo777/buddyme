@@ -4,15 +4,15 @@
 
 # buddyMe
 
-**BuddyMe — Build Smarter Agents**
+**BuddyMe — Trustworthy and Controllable personal Agent**
 
-Runtime hot-swapping across 6 major LLM providers. Layered persona, three-tier skill loading, and heartbeat memory — built for developers who need flexibility.
+Runtime hot-swapping across 6 major LLM providers. Every plan and every tool call is visible and traceable, permissions are yours to grant, and data stays on your own machine — built for people who want to stay in control.
 
-Multi-model hot-swap · Tool calling · Skill system · Persistent memory · Scheduled tasks
+Trustworthy & Controllable · Multi-model hot-swap · Tool calling · Skill system · Persistent memory · Scheduled tasks
 
 [Blog](https://www.buddyme.cn/) · [GitHub](https://github.com/virgo777/buddyme)
 
-**🚀 Desktop Client v1.0.50 Released** — [Download Now](https://www.buddyme.cn/download/) · Free daily quota: **45M Tokens** / **1,000 calls** (image gen 100 pts/image, unified quota)
+**🚀 Desktop Client v0.17.0.0 Released** — [Download Now](https://www.buddyme.cn/download/) · Free daily quota: **45M Tokens** / **1,000 calls** (image gen 100 pts/image, unified quota)
 
 </div>
 
@@ -39,7 +39,16 @@ Full task walkthrough: tongue-image analysis → annotated diagram generation �
 
 ## Introduction
 
+**BuddyMe is a Trustworthy and Controllable personal Agent.**
+
 buddyMe is a multi-model AI agent framework written in Python. It automatically decomposes complex tasks into subtasks, then plans, executes, and verifies each one before merging the results. It ships with 25+ built-in skills, 8 tools, a complete memory system, and scheduled-task capabilities — usable as a coding assistant or a general-purpose task agent.
+
+Unlike "hand it to a black box and wait", BuddyMe keeps you in control:
+
+- **Trustworthy** — every plan and every tool call is shown on screen, the execution chain is traceable and interruptible, with no invisible background operations
+- **Controllable** — tool permissions are granted on demand; destructive actions like delete or overwrite require your confirmation by default
+- **Local data** — files and context stay on your own machine, never uploaded, never leaked
+- **Model freedom** — hot-swap across multiple providers at runtime; switch, pause, or migrate at any time
 
 ## 🚀 Release Notes
 
