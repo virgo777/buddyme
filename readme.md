@@ -4,7 +4,7 @@
 
 # buddyMe
 
-**BuddyMe — 可信可控的个人 AI 智能体助手**
+**BuddyMe — 可信可控的个人智能助手**
 **Trustworthy and Controllable personal Agent**
 
 支持 6 大 LLM 供应商运行时热切换。每一次规划、每一次工具调用都可见可追溯，权限按需收放，数据本地落盘——为需要掌控感的用户而生。
@@ -41,7 +41,7 @@
 
 ## 项目简介
 
-**BuddyMe 是可信可控的个人 AI 智能体助手**（Trustworthy and Controllable personal Agent）。
+**BuddyMe 是可信可控的个人智能助手**（Trustworthy and Controllable personal Agent）。
 
 buddyMe 是一个 Python 实现的多模型 AI 智能体框架。它能够将复杂任务自动拆解为子任务，逐一规划、执行、验证，并合并结果。内置 25+ 技能、8 个工具、完整的记忆系统和定时调度能力，可作为编程助手或通用任务代理使用。
 
