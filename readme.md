@@ -13,7 +13,7 @@
 
 [Blog](https://www.buddyme.cn/) · [GitHub](https://github.com/virgo777/buddyme)
 
-**🚀 桌面客户端 v0.17.0.0 已发布** —— [立即下载](https://www.buddyme.cn/download/) · 每日免费 **4500 万 Token** / **1000 次**免费调用（作图 100 点/张，统一额度）
+**🚀 桌面客户端 v0.17.0.1 已发布** —— [立即下载](https://www.buddyme.cn/download/) · 每日免费 **4500 万 Token** / **1000 次**免费调用（作图 100 点/张，统一额度）
 
 </div>
 
@@ -103,7 +103,7 @@ buddyMe 是一个 Python 实现的多模型 AI 智能体框架。它能够将复
 
 ### 方式一：桌面客户端（推荐，开箱即用）
 
-**[⬇ 下载 BuddyMe 桌面客户端 v0.17.0.0](https://www.buddyme.cn/download/)**
+**[⬇ 下载 BuddyMe 桌面客户端 v0.17.0.1](https://www.buddyme.cn/download/)**
 
 - Windows 一键安装（内置全部依赖，无需配置 Python 环境）
 - 注册即享**每日免费 4500 万 Token / 1000 次调用**（作图 100 点/张，统一额度）

@@ -12,7 +12,7 @@ Trustworthy & Controllable · Multi-model hot-swap · Tool calling · Skill syst
 
 [Blog](https://www.buddyme.cn/) · [GitHub](https://github.com/virgo777/buddyme)
 
-**🚀 Desktop Client v0.17.0.0 Released** — [Download Now](https://www.buddyme.cn/download/) · Free daily quota: **45M Tokens** / **1,000 calls** (image gen 100 pts/image, unified quota)
+**🚀 Desktop Client v0.17.0.1 Released** — [Download Now](https://www.buddyme.cn/download/) · Free daily quota: **45M Tokens** / **1,000 calls** (image gen 100 pts/image, unified quota)
 
 </div>
 
